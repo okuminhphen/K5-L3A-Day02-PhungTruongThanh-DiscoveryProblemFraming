@@ -162,7 +162,7 @@ Bước tiếp theo là quan sát cách học viên sử dụng các tính năng
 
 **Phụ trách:** Mai Văn Thanh. Sơ đồ được AI hỗ trợ chuyển từ mô tả trong [Problem Card B1 của Trường](../individual/2A202603663_LeQuangTruong.md) và candidate đã chọn tại mục 2.4; Thanh cần kiểm tra từng bước với người dùng thật.
 
-**Cơ sở và trạng thái:** CP4 đã có assumption map, bộ câu hỏi và research, nhưng chưa có phỏng vấn ngoài nhóm hay số đo thời gian. Khoảng 15 phút/ngày là ước lượng của Trường cho việc đọc lướt và nhận biết tin quan trọng, chưa phải tổng thời gian đã đo. Quy trình dưới đây là bản thiết kế để kiểm tra; CP6 hiện kết luận **Not Yet**, chỉ xem xét Workflow sau khi thử cách đơn giản hơn. Định nghĩa metric, mục tiêu đề xuất và nhật ký đo nằm trong [kế hoạch metric CP5](../assets/cp5-metric-plan.md).
+**Cơ sở và trạng thái:** CP4 đã có assumption map, bộ câu hỏi, research và 2 phỏng vấn ngoài nhóm (P1, P2), nhưng thời gian đều là ước lượng và chưa có số đo bấm giờ thực tế. Khoảng 15 phút/ngày là ước lượng của Trường cho việc đọc lướt và nhận biết tin quan trọng, chưa phải tổng thời gian đã đo. Quy trình dưới đây là bản thiết kế để kiểm tra; CP6 hiện kết luận **Not Yet**, chỉ xem xét Workflow sau khi thử cách đơn giản hơn. Định nghĩa metric, mục tiêu đề xuất và nhật ký đo nằm trong [kế hoạch metric CP5](../assets/cp5-metric-plan.md).
 
 ### 4.1. Quy trình hiện tại
 
@@ -191,7 +191,7 @@ flowchart TD
 
 **Cụm bước nghẽn tạm xác định:** C3–C4: đọc lướt nhiều tin và tự phân biệt thông báo hạn nộp/đổi lịch với thảo luận. Card B1 ước lượng gộp hai bước khoảng 15 phút/ngày, 5 ngày/tuần; chưa tách t3 và t4 để xác định bước nào chiếm nhiều thời gian nhất. Không tự chia con số này cho từng bước hoặc coi đó là tổng t1–t6. Tổng thời gian hiện tại phải được đo lại, gồm cả quay lại đọc và sửa ghi chú.
 
-**Tần suất và bằng chứng:** 5 ngày/tuần và một lần bỏ sót tin đổi lịch là thông tin tự khai trong báo cáo Trường. Repo chưa có ảnh/link chứng minh hay dữ liệu người ngoài nhóm; khoảng 40 thành viên kênh không phải 40 người đã xác nhận pain.
+**Tần suất và bằng chứng:** 5 ngày/tuần và một lần bỏ sót tin đổi lịch là thông tin tự khai trong báo cáo Trường. Hai phỏng vấn ngoài nhóm (P1, P2) ở mục 3.2 ghi nhận các lần tìm thông báo mất 3–5 phút (ước lượng) và từng bỏ sót chi tiết/bản cập nhật, nhưng chưa xác nhận con số 15 phút/ngày; khoảng 40 thành viên kênh không phải 40 người đã xác nhận pain.
 
 ### 4.2. Quy trình tương lai
 
@@ -267,7 +267,7 @@ Số bước dưới đây là số **loại bước chức năng** trên luồn
 
 ## 5. Problem Statement v0 (CP5)
 
-**Phụ trách:** Mai Văn Thanh. Bản dưới hiệu chỉnh v0 đã có trên GitHub tại commit `ab07389`, dựa trên Card B1 và phản biện về metric. Đây là **bản dự thảo để nhóm rà soát**, chưa phải Problem Statement đã được kiểm chứng ngoài nhóm. Các sửa đổi do AI hỗ trợ được ghi riêng; không suy thành nhóm đã đồng ý.
+**Phụ trách:** Mai Văn Thanh. Bản dưới hiệu chỉnh v0 đã có trên GitHub tại commit `ab07389`, dựa trên Card B1 và phản biện về metric. Đây là **bản dự thảo để nhóm rà soát**, cần đối chiếu thêm với kết quả 2 phỏng vấn ngoài nhóm (P1, P2) và số liệu bấm giờ thực tế. Các sửa đổi do AI hỗ trợ được ghi riêng; không suy thành nhóm đã đồng ý.
 
 ### 5.1. Sáu trường của v0
 
@@ -290,8 +290,8 @@ Số bước dưới đây là số **loại bước chức năng** trên luồn
 | Nhanh hơn có thể do bỏ kiểm nguồn hoặc chuyển công việc cho người đăng | Tính cả kiểm tra, sửa sai, fallback; ghi riêng tổng thời gian và công sức đánh dấu/ghim | Chốt target và mức công sức chấp nhận được trước khi thử |
 | Mặc định cần Workflow dù chưa thử cách đơn giản | Có phương án No AI trước; Workflow chỉ là kịch bản có điều kiện, phù hợp quyết định Not Yet | Nhóm tự quyết định sau bằng chứng, ghi đồng ý/không đồng ý với từng góp ý khi rà soát |
 
-- **Phản biện 1 (từ AI):** Baseline 15 phút/ngày và tần suất sót 1 lần/tháng mới chỉ là ước lượng chủ quan của 1 học viên (Trường), chưa có số liệu đo đạc thực tế của các bạn khác trong lớp.
-  - *Nhóm đồng ý:* Nhóm xác định rõ con số 15 phút là giả thuyết ban đầu (đã ghi trong Assumption Map CP4) và sẽ tổ chức bấm giờ thực tế cho 3-5 học viên ở giai đoạn pilot để có baseline chuẩn xác.
+- **Phản biện 1 (từ AI):** Baseline 15 phút/ngày và tần suất sót 1 lần/tháng mới chỉ là ước lượng chủ quan của 1 học viên (Trường), chưa có số liệu đo bấm giờ thực tế của các bạn khác trong lớp.
+  - *Nhóm đồng ý:* Hai phỏng vấn ngoài nhóm (P1, P2) cũng mới ghi nhận thời gian ước lượng (3–5 phút) ở quy mô mẫu nhỏ; nhóm giữ rõ con số 15 phút là giả thuyết ban đầu (đã ghi trong CP4) và sẽ tổ chức bấm giờ thực tế cho 3-5 học viên trước khi chốt giải pháp.
 - **Phản biện 2 (từ Phụng & Thanh):** Nếu giảng viên/mentor chỉ cần đăng thông báo vào kênh `#announcement` và khóa chat thì học viên có còn mất 15 phút không? Cần phân định rõ vấn đề do thói quen tổ chức kênh hay do công cụ.
   - *Nhóm đồng ý một phần:* Dù có kênh `#announcement`, thực tế trợ giảng và học viên vẫn thảo luận về việc gia hạn, dời lịch ngay trong thread bài học. Quy trình mới cần kết hợp cả quy ước kênh (No AI/Rule) trước khi phụ thuộc hoàn toàn vào AI.
 
@@ -321,7 +321,7 @@ Vì sao:
 **Mức chọn:** **Workflow (Kết hợp Rule + AI trích xuất + Con người kiểm duyệt)** nếu cần giải pháp công nghệ; nhưng ưu tiên thử nghiệm **Rule + No AI** trước theo kết luận nghiên cứu.
 
 **Vì sao không chọn mức đơn giản hơn:**
-Nếu chỉ dùng **No AI** (quy ước kênh), kinh nghiệm thực tế cho thấy rất khó ép 100% người dạy và học viên tuân thủ nghiêm ngặt, nhất là trong các kỳ đồ án gấp rút khi thông báo dời lịch thường phát sinh ngay giữa thread chat. Nếu chỉ dùng **Rule** (keyword search), tỷ lệ bỏ sót (false negative) quá cao do sự phong phú của tiếng Việt và ngữ cảnh hội thoại, mà trong môi trường học tập thì bỏ sót deadline gây thiệt hại nặng nề hơn rất nhiều.
+Nếu chỉ dùng **No AI** (quy ước kênh), ghi nhận từ P1/P2 cho thấy học viên vẫn phải chuyển kênh hoặc có thể lưu ảnh cũ mà không nhận ra tin đã sửa, nhất là khi thông báo phát sinh giữa thread chat. Nếu chỉ dùng **Rule** (keyword search), kết quả kiểm chứng cho thấy người học hay tìm sai từ khóa (P1 tìm `"record"` không ra phải đổi `"ghi hình"`, P2 tìm `"Chủ nhật"` bị nhầm lịch tuần trước) do tính đa dạng của ngôn ngữ tự nhiên; trong môi trường học tập, bỏ sót deadline gây thiệt hại nặng hơn rất nhiều. Dù vậy, theo kết luận CP4 và CP6, nhóm vẫn quyết định **Not Yet** để đo baseline thật và thử nghiệm quy ước No AI trước khi triển khai Workflow.
 
 ### 6.3. AI Canvas rút gọn
 

@@ -41,7 +41,7 @@ Không ghi email hay số điện thoại vào bảng này, vì repo có thể �
 - Chuẩn bị 5 problem scan và 3 Problem Card thuộc bối cảnh hỗ trợ IT nội bộ.
 - Nhóm trưởng điều phối thảo luận CP3 (hội tụ, cluster, dựng cây OST, chấm điểm shortlist).
 - Phụ trách chính phần Research giải pháp có sẵn (Discord Search, Pinned Messages, Announcement Channels) tại CP4.
-- Dự kiến hỗ trợ vẽ quy trình (CP5) và tổng hợp quyết định đánh giá 4 rủi ro (CP6).
+- Tham gia hoàn thiện quy trình trước/sau (CP5), Problem Statement v0–v1 và đánh giá 4 rủi ro, quyết định `Not Yet` (CP6).
 
 **Đóng góp cụ thể:**
 
@@ -50,16 +50,17 @@ Không ghi email hay số điện thoại vào bảng này, vì repo có thể �
 - Đặt câu hỏi phản biện làm rõ bài toán cho Trường (B1 về tính năng ghim tin của Discord, B3 về conflict file) và Thanh (C2 về mã QR điểm danh).
 - Hoàn thành bảng so sánh công cụ sẵn có và kết luận research ở mục 3.3 [group_report.md](report/team/group_report.md).
 - Tiếp nhận phản biện của Trường về việc biểu mẫu bắt buộc có thể khiến người dùng ngại điền, từ đó hạ mức can thiệp nháp xuống Rule (form bắt buộc).
+- Phản biện và bổ sung metric chất lượng trích xuất (≥95%) cho Problem Statement v1, cùng nhóm chốt 4 tiêu chí đánh giá đầu ra AI, đánh giá 4 rủi ro và thiết lập 2 ngưỡng dừng cho quyết định `Not Yet` ở mục 4–8 [group_report.md](report/team/group_report.md).
 
 **Bằng chứng:**
 
 - Báo cáo cá nhân: [2A202603693_LeMinhPhung.md](report/individual/2A202603693_LeMinhPhung.md).
-- Báo cáo nhóm: các mục 2.1 (A1-A3), 2.2, 2.3, 2.4, 3.1 và 3.3 của [group_report.md](report/team/group_report.md).
+- Báo cáo nhóm: các mục 2.1 (A1–A3), 2.2, 2.3, 2.4, 3.1, 3.3 và phần đóng góp mục 4–8 của [group_report.md](report/team/group_report.md).
 
 **Điều mình học được từ phần nhóm:**
 
 - Tránh tư duy "solution-first": Ban đầu định hướng giải quyết vấn đề IT nội bộ, nhưng qua thảo luận nhận thấy candidate B1 của Trường có phạm vi rõ ràng, metric dễ đo và đối tượng người dùng (học viên trong lớp) tiếp cận kiểm chứng dễ hơn nhiều trong khuôn khổ bài lab.
-- Khi làm research ở CP4, nhận ra Discord đã có nhiều tính năng quản lý thông báo (Search, Pin, Announcement), do đó không thể vội vàng kết luận là cần AI/Agent nếu chưa kiểm chứng tại sao người dùng chưa dùng hiệu quả các công cụ sẵn có.
+- Khi làm research và kiểm chứng ở CP4, nhận ra Discord đã có nhiều tính năng quản lý thông báo (Search, Pin, Announcement) và 2 phỏng vấn ngoài nhóm mới ghi nhận thời gian ước lượng, do đó không thể vội vàng chọn `Go` làm AI/Agent khi chưa đo baseline thật và thử nghiệm phương án No AI trước.
 
 ### LeQuangTruong-2A202603663
 
